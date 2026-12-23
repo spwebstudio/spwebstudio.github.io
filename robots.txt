@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spwebstudio.github.io/sitemap.xml

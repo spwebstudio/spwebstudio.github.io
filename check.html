@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1분 자가점검 | SP웹스튜디오</title>
+<meta name="description" content="우리 가게, 손님이 휴대폰으로 찾으면 어떻게 보일까요? 질문 다섯 개에 고르기만 하면 결과와 오늘 혼자 고쳐 볼 수 있는 방법을 바로 보여 드립니다. 이름·연락처는 묻지 않고, 답은 어디에도 보내거나 저장하지 않습니다.">
+<link rel="canonical" href="https://spwebstudio.github.io/check.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SP웹스튜디오">
+<meta property="og:title" content="1분 자가점검 | SP웹스튜디오">
+<meta property="og:description" content="질문 다섯 개로 우리 가게 홈페이지·검색 상태를 확인하고, 오늘 혼자 고쳐 볼 수 있는 방법을 바로 받아 보세요.">
+<meta property="og:url" content="https://spwebstudio.github.io/check.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="theme-color" content="#0e0e0f">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-head" id="top">
+  <a class="logo" href="index.html" aria-label="SP웹스튜디오 첫 페이지로">SP웹스튜디오</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+    <span class="menu-word">메뉴</span>
+    <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+  </button>
+  <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+    <ol class="nav-list">
+      <li><a href="index.html#about"><span class="num" aria-hidden="true">01</span>하는 일</a></li>
+      <li><a href="index.html#work"><span class="num" aria-hidden="true">02</span>만든 샘플</a></li>
+      <li><a href="check.html" aria-current="page"><span class="num" aria-hidden="true">03</span>1분 자가점검</a></li>
+      <li><a href="index.html#service"><span class="num" aria-hidden="true">04</span>상품과 무료 진단</a></li>
+      <li><a href="index.html#record"><span class="num" aria-hidden="true">05</span>AI 검색 실험 기록</a></li>
+      <li><a href="index.html#faq"><span class="num" aria-hidden="true">06</span>자주 묻는 질문</a></li>
+      <li><a href="index.html#contact"><span class="num" aria-hidden="true">07</span>문의하기</a></li>
+    </ol>
+    <p class="nav-mail">상담 <a href="mailto:spwebstudio.kr@gmail.com">spwebstudio.kr@gmail.com</a></p>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="ck-hero" data-tone="dark" aria-labelledby="ck-title">
+    <div class="wrap">
+      <p class="eyebrow"><span class="arrow" aria-hidden="true">↘</span>1분 자가점검<br>질문 5개 · 고르기만 하면 됩니다</p>
+      <h1 id="ck-title" class="ck-title"><span class="s"><span class="k">우리 가게,</span> <span class="k">손님이</span> <span class="k">휴대폰으로 찾으면</span> <span class="k"><em>어떻게</em> 보일까요?</span></span></h1>
+      <p class="hero-lead"><span class="s"><span class="k">휴대폰을 옆에 두고</span> <span class="k">답해 보세요.</span></span> <span class="s"><span class="k">이름이나 연락처는</span> <span class="k">묻지 않습니다.</span></span> <span class="s"><span class="k">답은 이 화면 안에서만</span> <span class="k">계산하고,</span> <span class="k">어디에도 보내거나</span> <span class="k">저장하지 않습니다.</span></span></p>
+    </div>
+  </section>
+
+  <section class="ck-body" data-tone="light" aria-label="점검 질문">
+    <div class="wrap">
+      <p class="nojs-note" role="note"><span class="s"><span class="k">이 점검은 자바스크립트가 필요해요.</span></span> <span class="s"><span class="k">브라우저에서</span> <span class="k">자바스크립트를 켜면</span> <span class="k">결과를 바로 볼 수 있습니다.</span></span> <span class="s"><span class="k">질문은 아래에서</span> <span class="k">먼저 읽어 보실 수 있어요.</span></span></p>
+
+      <form class="ck-form" id="ck-form" novalidate onsubmit="return false">
+        <fieldset class="q" data-q="1">
+          <legend><span class="q-n">01</span><span class="q-text"><span class="s"><span class="k">휴대폰으로 우리 가게 홈페이지</span><span class="k">(또는 소개 페이지)를 열면,</span> <span class="k">첫 화면에서</span> <span class="k">무슨 가게인지와</span> <span class="k">어느 동네인지가</span> <span class="k">바로 보이나요?</span></span></span></legend>
+          <div class="opts">
+            <label><input type="radio" name="q1" value="good"> 보인다</label>
+            <label><input type="radio" name="q1" value="bad"> 안 보인다</label>
+            <label><input type="radio" name="q1" value="none"> 홈페이지가 없다</label>
+          </div>
+          <p class="q-note none-note" id="none-note" hidden><span class="s"><span class="k">괜찮아요.</span></span> <span class="s"><span class="k">아래 질문은 지금 쓰시는</span> <span class="k"><strong>블로그·인스타그램·네이버 지도</strong></span> <span class="k">기준으로 답해 주세요.</span></span></p>
+        </fieldset>
+
+        <fieldset class="q" data-q="2">
+          <legend><span class="q-n">02</span><span class="q-text"><span class="s"><span class="k">첫 화면에서</span> <span class="k">전화나 문의 버튼까지</span> <span class="k">몇 번 눌러야 하나요?</span></span></span></legend>
+          <div class="opts">
+            <label><input type="radio" name="q2" value="good"> 1번</label>
+            <label><input type="radio" name="q2" value="mid"> 2~3번</label>
+            <label><input type="radio" name="q2" value="bad"> 4번 이상이거나 못 찾겠다</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-q="3">
+          <legend><span class="q-n">03</span><span class="q-text"><span class="s"><span class="k">네이버 지도, 인스타그램,</span> <span class="k">홈페이지에 적힌</span> <span class="k">영업시간·주소·전화번호가</span> <span class="k">모두 같나요?</span></span></span></legend>
+          <div class="opts">
+            <label><input type="radio" name="q3" value="good"> 모두 같다</label>
+            <label><input type="radio" name="q3" value="bad"> 다른 곳이 있다</label>
+            <label><input type="radio" name="q3" value="unknown"> 확인해 본 적 없다</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-q="4" aria-describedby="q4-note">
+          <legend><span class="q-n">04</span><span class="q-text"><span class="s"><span class="k">챗GPT나 네이버에</span> <span class="k">"우리 동네 + 업종 추천"을 물으면</span> <span class="k">우리 가게 이름이 나오나요?</span></span></span></legend>
+          <p class="q-note" id="q4-note"><span class="s"><span class="k">지금 물어보기 어렵다면</span> <span class="k">"물어본 적 없다"를</span> <span class="k">골라도 됩니다.</span></span></p>
+          <div class="opts">
+            <label><input type="radio" name="q4" value="good"> 나온다</label>
+            <label><input type="radio" name="q4" value="bad"> 안 나온다</label>
+            <label><input type="radio" name="q4" value="unknown"> 물어본 적 없다</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="q" data-q="5">
+          <legend><span class="q-n">05</span><span class="q-text"><span class="s"><span class="k">홈페이지에</span> <span class="k">가격(또는 가격 범위),</span> <span class="k">자주 묻는 질문,</span> <span class="k">최근 날짜가 적힌</span> <span class="k">사례나 공지가 있나요?</span></span></span></legend>
+          <div class="opts">
+            <label><input type="radio" name="q5" value="good"> 셋 다 있다</label>
+            <label><input type="radio" name="q5" value="mid"> 일부만 있다</label>
+            <label><input type="radio" name="q5" value="bad"> 없다</label>
+          </div>
+        </fieldset>
+
+        <p class="ck-error" id="ck-error" role="alert" hidden></p>
+        <p class="ck-submit"><button class="btn btn-dark" type="submit">결과 보기</button></p>
+      </form>
+
+      <section class="ck-result" id="ck-result" aria-labelledby="result-title" hidden>
+        <p class="label dark">점검 결과</p>
+        <h2 id="result-title" class="ck-result-title" tabindex="-1"></h2>
+        <p class="ck-count" id="ck-count"></p>
+        <p class="body-text dark" id="ck-summary"></p>
+
+        <div class="ck-nohome" id="ck-nohome" hidden>
+          <h3><span class="s"><span class="k">홈페이지가 없을 때</span> <span class="k">먼저 할 수 있는 것</span></span></h3>
+          <p><span class="s"><span class="k">네이버 지도와</span> <span class="k">인스타그램 프로필에</span> <span class="k"><strong>업종·동네·영업시간·문의 방법</strong>을</span> <span class="k">같은 글로 맞춰</span> <span class="k">적어 두세요.</span></span> <span class="s"><span class="k">손님은 어느 쪽으로 들어와도</span> <span class="k">같은 정보를 보게 됩니다.</span></span></p>
+          <p><span class="s"><span class="k">알아 두실 점:</span> <span class="k">2026년 12월 22일에</span> <span class="k">네이버 블로그의 robots.txt</span><span class="k">(검색 로봇에게 수집해도 되는</span> <span class="k">범위를 알려 주는 파일)를</span> <span class="k">확인해 보니,</span> <span class="k">ChatGPT·Perplexity·Claude 같은</span> <span class="k">AI 검색 로봇의 수집을</span> <span class="k">막아 두었습니다.</span></span> <span class="s"><span class="k">AI 검색까지 생각하면</span> <span class="k">가게 정보를 정리한 페이지가</span> <span class="k">따로 하나 있으면 좋습니다.</span></span></p>
+        </div>
+
+        <div class="ck-tips" id="ck-tips" hidden>
+          <h3>오늘 혼자 해 볼 수 있는 것</h3>
+          <ol id="ck-tip-list"></ol>
+        </div>
+
+        <div class="ck-next">
+          <p><span class="s"><span class="k">더 자세히 보고 싶으시면</span> <span class="k"><a class="inline-link" href="index.html#contact">무료 진단</a>을</span> <span class="k">신청해 주세요.</span></span> <span class="s"><span class="k">가게 이름과 지역만</span> <span class="k"><a class="inline-link" href="mailto:spwebstudio.kr@gmail.com">이메일</a>이나</span> <span class="k"><a class="inline-link" href="https://www.instagram.com/spwebstudio_kr/" target="_blank" rel="noopener">인스타그램 DM(새 창)</a>으로</span> <span class="k">보내 주시면 됩니다.</span></span></p>
+          <p><button class="btn btn-ghost" type="button" id="ck-retry">다시 하기</button></p>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-tone="dark">
+  <div class="marquee big" data-marquee>
+    <div class="marquee-track">
+      <p class="marquee-text">SP웹스튜디오 — 동네 가게 홈페이지 —&nbsp;</p>
+      <p class="marquee-text" aria-hidden="true">SP웹스튜디오 — 동네 가게 홈페이지 —&nbsp;</p>
+    </div>
+    <button class="marquee-toggle" type="button" aria-pressed="false">멈춤</button>
+  </div>
+  <div class="wrap foot-row">
+    <a class="text-link on-dark" href="#top">맨 위로</a>
+    <p><span class="s"><span class="k">© 2026 SP웹스튜디오.</span></span> <span class="s"><span class="k">이 사이트에 소개한 샘플 네 곳은</span> <span class="k">포트폴리오용 가상 업체입니다.</span></span></p>
+    <a class="text-link on-dark" href="https://www.instagram.com/spwebstudio_kr/" target="_blank" rel="noopener">인스타그램</a>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+<script src="check.js" defer></script>
+</body>
+</html>
