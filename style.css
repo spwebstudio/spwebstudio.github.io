@@ -254,7 +254,10 @@ body.no-scroll { overflow: hidden; }
 .free { margin-top: 88px; display: grid; gap: 16px; max-width: 46em; }
 .free h3 { font-size: var(--fs-big); font-weight: 800; letter-spacing: -.025em; }
 .free p { color: var(--muted-dark); }
-.free .text-link { margin-top: 8px; justify-self: start; }
+.free { scroll-margin-top: 92px; }
+.free:focus { outline: none; }
+.free .free-go { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; margin-top: 8px; }
+.free .text-link { margin-top: 0; }
 .by-type { margin-top: 88px; }
 .by-type dl { margin-top: 20px; border-top: 1px solid var(--line-dark); }
 .by-type dl > div { display: grid; gap: 4px; padding: 20px 0; border-bottom: 1px solid var(--line-dark); }
@@ -447,3 +450,7 @@ html { scroll-padding-top: calc(var(--head-h) + 16px); } /* 고정 머리글이 
   .site-nav, .nav-list a { transition: none !important; }
   .service-side { position: static !important; }
 }
+
+/* ---------- 12/31 추가: 인테리어 샘플 ---------- */
+.w0 .shot { aspect-ratio: 16 / 10; }
+@media (min-width: 900px) { .w0 { grid-column: 1 / -1; } }
